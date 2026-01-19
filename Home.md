@@ -2,4 +2,6 @@
 
 ## 使い方
 
-あなたの名前を入力して診断するボタンを押してください。
+<i>あなたの名前を入力して診断するボタンを押してください。</i>
+
+[こちらのリンクから遊べます](https://takarisu.github.io/assessment/assessment.html)
